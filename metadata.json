@@ -1,0 +1,6 @@
+{
+  "name": "Gamelan Nusantara",
+  "description": "An interactive educational museum and virtual bronze orchestra simulator exploring Indonesian gamelan music, instruments, scales, rhythms, and cultural heritage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
